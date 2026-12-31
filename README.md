@@ -1,32 +1,37 @@
 # Golden Dreams
 
-A premium, responsive landing page for the Golden Dreams Roblox community.
+A dark, Roblox-inspired landing page for the Golden Dreams community.
 
 ## Run locally
 
-This is a dependency-free static website. Open `index.html` directly, or serve the project folder with any static file server.
-
-For example, with Python:
+This is a static website with no build step or package dependencies.
 
 ```bash
 python -m http.server 8000
 ```
 
-Then open http://localhost:8000.
+Open http://localhost:8000.
 
 ## Structure
 
-- `index.html` — page structure, metadata, and content
-- `styles.css` — visual system, responsive layout, and motion
-- `app.js` — mobile navigation, reveal-on-scroll, and current year
-- `assets/golden-dreams-mark.svg` — supplied Golden Dreams logo, preserved inside an SVG wrapper
+- `index.html` — page structure, SEO metadata, and community destinations
+- `styles.css` — charcoal-and-bronze design system, responsive layout, 3D-inspired visual styling
+- `app.js` — accessible mobile navigation, reveal-on-scroll, and current year
+- `assets/golden-dreams-mark.svg` — original Golden Dreams monogram
+- `assets/dream-world.svg` — custom illustrated 3D-style Roblox-inspired floating world
+- `scripts/check-site.mjs` — dependency-free checks for links, assets, metadata, and accessibility basics
+
+## Community links
+
+- Roblox: https://www.roblox.com/communities/747959202
+- Discord: https://discord.gg/ZmtA6eB6h
+
+TikTok, Instagram, and YouTube are shown as Coming Soon placeholders. No placeholder social URLs or handles are invented.
 
 ## Brand direction
 
-The visual identity is built around the supplied gold monogram: warm ivory, champagne gold, deep charcoal, editorial serif typography, generous spacing, fine borders, and restrained motion.
-
-The page links to the official Roblox community (ID: 747959202). Experience cards and member statistics are intentionally not fabricated; replace the vision pillars or add real experience links as the studio publishes them.
+The identity keeps the supplied GD mark while moving to a low-glare dark palette: graphite, muted bronze, and aged gold. Block-world geometry, an isometric environment illustration, fine interface lines, and restrained motion give the website a more Roblox-native creator-community character without relying on generic neon effects or emoji decoration.
 
 ## Deploy
 
-The site is static and can be deployed directly to GitHub Pages, Vercel, Netlify, or any static host. No build command or package installation is required. Run `node scripts/check-site.mjs` to verify local assets, in-page links, metadata, and accessibility-oriented implementation checks.
+Deploy the project as a static site to GitHub Pages, Vercel, Netlify, or another static host. No build command is required.
