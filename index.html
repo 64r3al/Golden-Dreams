@@ -3,46 +3,38 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171916">
-  <meta name="description" content="Enter Golden Dreams — a Roblox community for imaginative worlds, memorable play, and a better kind of game night. Join the group and Discord.">
+  <meta name="theme-color" content="#17182c">
+  <meta name="description" content="Welcome to Golden Dreams! Discover Roblox world previews, meet the community, and join our Roblox group and Discord server.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Golden Dreams — Your next favourite world starts here">
-  <meta property="og:description" content="Explore the Golden Dreams Roblox community. Join our group and Discord to follow what we're creating.">
-  <meta property="og:image" content="assets/dream-world.svg">
-  <title>Golden Dreams — Your next favourite world starts here</title>
+  <meta property="og:title" content="Golden Dreams — Play, Explore & Dream Together">
+  <meta property="og:description" content="A friendly Roblox community for big adventures, new friends, and worlds full of imagination.">
+  <meta property="og:image" content="assets/hero-playworld.svg">
+  <title>Golden Dreams — Play, Explore & Dream Together</title>
   <link rel="icon" type="image/svg+xml" href="assets/golden-dreams-mark.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="responsive.css">
+  <link rel="stylesheet" href="playful.css">
   <script src="app.js" defer></script>
 </head>
-<body>
+<body class="play-page">
   <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header" id="top">
-    <div class="header-inner">
-      <a class="brand" href="#top" aria-label="Golden Dreams home">
-        <span class="brand-mark-wrap"><img class="brand-mark" src="assets/golden-dreams-mark.svg" alt=""></span>
-        <span class="brand-copy">
-          <span class="brand-name">Golden Dreams</span>
-          <span class="brand-caption">ROBLOX COMMUNITY</span>
-        </span>
+  <header class="site-header play-header" id="top">
+    <div class="header-inner play-header-inner">
+      <a class="brand play-brand" href="#top" aria-label="Golden Dreams home">
+        <span class="brand-mark-wrap play-brand-mark"><img class="brand-mark" src="assets/golden-dreams-mark.svg" alt=""></span>
+        <span class="brand-copy"><span class="brand-name">Golden Dreams</span><span class="brand-caption">ROBLOX COMMUNITY</span></span>
       </a>
-
-      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
-        <span></span><span></span>
-      </button>
-
-      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
-        <a href="#experiences">Experiences</a>
-        <a href="#about">Our world</a>
+      <button class="menu-toggle play-menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav play-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#top" class="play-nav-active">Home</a>
+        <a href="#worlds">World previews</a>
+        <a href="#fun">The fun stuff</a>
         <a href="#community">Community</a>
-        <div class="nav-actions">
-          <a class="nav-discord" href="https://discord.gg/ZmtA6eB6h" target="_blank" rel="noopener noreferrer">
-            <svg class="discord-mark" viewBox="0 0 24 18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.1 3.1h9.8c2.2 0 3.8 1.6 4.3 4l.7 3.3c.4 2-.9 3.1-2.5 2.2l-2.6-1.7H7.2l-2.6 1.7c-1.6.9-2.9-.2-2.5-2.2L2.8 7c.5-2.3 2.1-3.9 4.3-3.9Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M7.4 7.4h.1M16.5 7.4h.1" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M6.2 3.7 5.3 2.1M17.8 3.7l.9-1.6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg> Discord <span class="external-arrow" aria-hidden="true">↗</span>
-          </a>
+        <div class="nav-actions play-nav-actions">
+          <a class="nav-discord" href="https://discord.gg/ZmtA6eB6h" target="_blank" rel="noopener noreferrer"><span class="play-discord-icon" aria-hidden="true">D</span> Discord <span aria-hidden="true">↗</span></a>
           <a class="nav-roblox" href="https://www.roblox.com/communities/747959202" target="_blank" rel="noopener noreferrer">Join Roblox <span aria-hidden="true">↗</span></a>
         </div>
       </nav>
@@ -50,175 +42,98 @@
   </header>
 
   <main id="main">
-    <section class="hero section-shell" aria-labelledby="hero-title">
-      <div class="hero-copy" data-reveal>
-        <div class="eyebrow"><span class="eyebrow-pip"></span> AN INDEPENDENT ROBLOX COMMUNITY <span class="eyebrow-rule"></span> EST. IN IMAGINATION</div>
-        <h1 id="hero-title">Your next<br>favourite <span>world</span><br>starts here.</h1>
-        <p class="hero-description">A place for curious players, big ideas, and the kind of experiences you want to come back to. Welcome to Golden Dreams.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="https://www.roblox.com/communities/747959202" target="_blank" rel="noopener noreferrer">
-            <span>Explore our Roblox group</span><span class="button-icon" aria-hidden="true">↗</span>
-          </a>
-          <a class="button button-quiet" href="https://discord.gg/ZmtA6eB6h" target="_blank" rel="noopener noreferrer">
-            <svg class="discord-mark" viewBox="0 0 24 18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.1 3.1h9.8c2.2 0 3.8 1.6 4.3 4l.7 3.3c.4 2-.9 3.1-2.5 2.2l-2.6-1.7H7.2l-2.6 1.7c-1.6.9-2.9-.2-2.5-2.2L2.8 7c.5-2.3 2.1-3.9 4.3-3.9Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M7.4 7.4h.1M16.5 7.4h.1" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M6.2 3.7 5.3 2.1M17.8 3.7l.9-1.6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg><span>Join the Discord</span>
-          </a>
+    <section class="play-hero">
+      <div class="hero-sky-glow hero-sky-glow-one" aria-hidden="true"></div>
+      <div class="hero-sky-glow hero-sky-glow-two" aria-hidden="true"></div>
+      <div class="play-hero-inner">
+        <div class="play-hero-copy" data-reveal>
+          <div class="play-kicker"><span class="kicker-spark">✦</span> HEY, PLAYER! WELCOME TO OUR WORLD</div>
+          <h1>Big dreams.<br><span class="title-pop">BIGGER</span> adventures.</h1>
+          <p class="play-hero-text">Ready to explore, make new friends, and find your next favourite game? You've found your people. Welcome to Golden Dreams!</p>
+          <div class="play-hero-actions">
+            <a class="play-button play-button-gold" href="https://www.roblox.com/communities/747959202" target="_blank" rel="noopener noreferrer"><span class="roblox-diamond" aria-hidden="true"></span> Join our Roblox group <span class="button-go" aria-hidden="true">➜</span></a>
+            <a class="play-button play-button-discord" href="https://discord.gg/ZmtA6eB6h" target="_blank" rel="noopener noreferrer"><span class="play-discord-icon" aria-hidden="true">D</span> Come say hello</a>
+          </div>
+          <div class="hero-welcome-note"><span class="welcome-dot"></span><span>Good vibes, great games, and friends to play with.</span></div>
         </div>
-        <div class="hero-proof">
-          <div class="proof-item">
-            <span class="proof-label">ON ROBLOX</span>
-            <span class="proof-value">Community <b>#747959202</b></span>
-          </div>
-          <span class="proof-divider"></span>
-          <div class="proof-item">
-            <span class="proof-label">ON DISCORD</span>
-            <span class="proof-value">The conversation starts here</span>
-          </div>
+        <div class="play-hero-art" data-reveal data-reveal-delay="160">
+          <div class="hero-art-glow" aria-hidden="true"></div>
+          <img src="assets/hero-playworld.svg" alt="Three cheerful block-style game avatars exploring a colourful floating island world with a golden portal and castle" fetchpriority="high">
+          <div class="hero-sticker sticker-top"><span>✦</span> ADVENTURE<br>LOADING...</div>
+          <div class="hero-sticker sticker-bottom"><span class="sticker-crown">♛</span> DREAM<br>TEAM!</div>
+          <div class="hero-art-caption">YOUR NEXT ADVENTURE IS WAITING</div>
         </div>
       </div>
-
-      <div class="hero-visual" data-reveal data-reveal-delay="160">
-        <div class="visual-topline"><span>GOLDEN DREAMS / UNIVERSE</span><span>01 — 03</span></div>
-        <div class="world-frame">
-          <div class="frame-grid" aria-hidden="true"></div>
-          <img class="world-art" src="assets/dream-world.svg" alt="A stylized 3D floating Roblox-inspired world with a blocky player, geometric platforms, and a golden portal">
-          <div class="world-stamp"><span class="stamp-orbit"></span><span class="stamp-main">GD</span><span class="stamp-sub">WORLD<br>BUILDER</span></div>
-          <div class="world-caption">
-            <span class="caption-index">ENVIRONMENT STUDY / 001</span>
-            <span class="caption-title">A little beyond<br>the ordinary.</span>
-          </div>
-        </div>
-        <div class="visual-foot"><span>IMAGINE / EXPLORE / PLAY</span><span class="visual-foot-line"></span><span>SCROLL TO DISCOVER ↓</span></div>
-      </div>
-      <div class="hero-vertical" aria-hidden="true">GOLDEN DREAMS — BUILT FOR PLAY</div>
+      <div class="hero-bottom-line"><span>PLAY</span><i></i><span>EXPLORE</span><i></i><span>MAKE FRIENDS</span><i></i><span>REPEAT!</span></div>
     </section>
 
-    <div class="ticker" aria-label="Golden Dreams values">
-      <div class="ticker-track">
-        <span>PLAY WITH PURPOSE</span><i></i><span>BUILT ON IMAGINATION</span><i></i><span>MADE TO BE SHARED</span><i></i><span>PLAY WITH PURPOSE</span><i></i><span>BUILT ON IMAGINATION</span><i></i><span>MADE TO BE SHARED</span><i></i>
+    <section class="play-worlds section-shell" id="worlds" aria-labelledby="worlds-title">
+      <div class="play-section-heading" data-reveal>
+        <div><div class="play-kicker"><span class="kicker-spark">✦</span> TAKE A LOOK AROUND</div><h2 id="worlds-title">Pick your next <span>adventure!</span></h2></div>
+        <p>Here are a few of the worlds we're dreaming up. Choose your favourite kind of fun and stay tuned for what's next!</p>
       </div>
-    </div>
-
-    <section class="experiences section-shell section-pad" id="experiences" aria-labelledby="experiences-title">
-      <div class="section-head" data-reveal>
-        <div>
-          <p class="section-index">01 / THE EXPERIENCE</p>
-          <h2 id="experiences-title">Not just another<br><span>place to play.</span></h2>
-        </div>
-        <p class="section-intro">The best worlds have a feeling. We want every detail — from the first join to the last little discovery — to make you want to stay a while.</p>
+      <div class="world-card-grid">
+        <article class="play-world-card world-card-purple" data-reveal>
+          <div class="world-card-art"><img src="assets/world-obby-preview.svg" alt="A block-style avatar jumping between colourful floating obstacle platforms" loading="lazy"><span class="world-card-tag">WORLD IDEA 01</span><span class="world-card-icon">↗</span></div>
+          <div class="world-card-content"><div class="world-card-status"><span></span> CONCEPT PREVIEW</div><h3>Obby Adventures</h3><p>Jump, dodge, climb and see how far you can go. Are you up for the challenge?</p><span class="coming-soon-label">COMING SOON</span></div>
+        </article>
+        <article class="play-world-card world-card-pink" data-reveal data-reveal-delay="100">
+          <div class="world-card-art"><img src="assets/world-pets-preview.svg" alt="Three cute colourful collectible fantasy pets with big friendly faces" loading="lazy"><span class="world-card-tag">WORLD IDEA 02</span><span class="world-card-icon">↗</span></div>
+          <div class="world-card-content"><div class="world-card-status"><span></span> CONCEPT PREVIEW</div><h3>Pet Parade</h3><p>Meet adorable little companions, collect your favourites and show them off.</p><span class="coming-soon-label">COMING SOON</span></div>
+        </article>
+        <article class="play-world-card world-card-gold" data-reveal data-reveal-delay="180">
+          <div class="world-card-art"><img src="assets/world-tycoon-preview.svg" alt="A colourful fantasy castle with golden towers on a floating game island" loading="lazy"><span class="world-card-tag">WORLD IDEA 03</span><span class="world-card-icon">↗</span></div>
+          <div class="world-card-content"><div class="world-card-status"><span></span> CONCEPT PREVIEW</div><h3>Dream Tycoon</h3><p>Build your dream place, unlock new areas and make it yours.</p><span class="coming-soon-label">COMING SOON</span></div>
+        </article>
       </div>
+      <div class="worlds-footnote"><span class="footnote-star">✦</span> These are preview ideas, not published Roblox experiences yet.</div>
+    </section>
 
-      <article class="feature-world" data-reveal>
-        <div class="feature-art">
-          <div class="feature-art-grid"></div>
-          <div class="feature-cube cube-large"></div>
-          <div class="feature-cube cube-small"></div>
-          <div class="feature-cube cube-tiny"></div>
-          <div class="feature-ring"></div>
-          <div class="feature-art-code">GD / 001<br>WORLD IN PROGRESS</div>
-          <div class="feature-art-bottom"><span>BUILT AROUND PLAY</span><span>01 — 03</span></div>
-        </div>
-        <div class="feature-copy">
-          <div class="status-row"><span class="status-pip"></span> THE JOURNEY IS JUST BEGINNING</div>
-          <p class="feature-overline">THE GOLDEN DREAMS UNIVERSE</p>
-          <h3>Something worth<br><em>coming back to.</em></h3>
-          <p>Our Roblox experiences are taking shape. Join the community to follow development, catch announcements, and be there when new worlds open their doors.</p>
-          <a class="inline-link" href="https://www.roblox.com/communities/747959202" target="_blank" rel="noopener noreferrer">Follow the group <span aria-hidden="true">↗</span></a>
-        </div>
-      </article>
-
-      <div class="principles" id="about">
-        <div class="principle" data-reveal>
-          <span class="principle-no">01</span>
-          <div class="principle-icon icon-discover"><span></span><span></span><span></span></div>
-          <h3>Explore freely.</h3>
-          <p>Curiosity should always lead somewhere interesting. We love worlds that invite players to look closer.</p>
-        </div>
-        <div class="principle" data-reveal data-reveal-delay="100">
-          <span class="principle-no">02</span>
-          <div class="principle-icon icon-build"><span></span><span></span><span></span></div>
-          <h3>Make it matter.</h3>
-          <p>Good design lives in the details. We believe the little things make an experience memorable.</p>
-        </div>
-        <div class="principle" data-reveal data-reveal-delay="180">
-          <span class="principle-no">03</span>
-          <div class="principle-icon icon-together"><span></span><span></span><span></span></div>
-          <h3>Play together.</h3>
-          <p>Games are better with good people around. Our community is part of every world we create.</p>
+    <section class="play-fun" id="fun" aria-labelledby="fun-title">
+      <div class="fun-inner section-shell">
+        <div class="fun-heading" data-reveal><div class="play-kicker"><span class="kicker-spark">✦</span> THERE'S ALWAYS SOMETHING TO DO</div><h2 id="fun-title">More than just <span>playing.</span></h2><p>Golden Dreams is about the fun you have along the way — and the people you meet doing it.</p></div>
+        <div class="fun-feature-grid">
+          <article class="fun-feature fun-feature-lilac" data-reveal><div class="fun-feature-graphic graphic-star" aria-hidden="true"><span>★</span></div><div><span class="fun-feature-number">01</span><h3>Find your next favourite</h3><p>Discover new experiences and find a world that feels made for you.</p></div></article>
+          <article class="fun-feature fun-feature-blue" data-reveal data-reveal-delay="80"><div class="fun-feature-graphic graphic-friends" aria-hidden="true"><span></span><span></span><span></span></div><div><span class="fun-feature-number">02</span><h3>Bring your friends</h3><p>Games are better together. Invite your crew and make some memories.</p></div></article>
+          <article class="fun-feature fun-feature-pink" data-reveal data-reveal-delay="160"><div class="fun-feature-graphic graphic-gem" aria-hidden="true"><span></span></div><div><span class="fun-feature-number">03</span><h3>Collect cool things</h3><p>We're big fans of secrets, surprises, shiny treasures and cute pets.</p></div></article>
+          <article class="fun-feature fun-feature-green" data-reveal data-reveal-delay="220"><div class="fun-feature-graphic graphic-flag" aria-hidden="true"><span></span></div><div><span class="fun-feature-number">04</span><h3>Dream up what's next</h3><p>Share ideas, cheer each other on and help shape our community.</p></div></article>
         </div>
       </div>
     </section>
 
-    <section class="community-section" id="community" aria-labelledby="community-title">
-      <div class="section-shell community-inner">
-        <div class="community-heading" data-reveal>
-          <p class="section-index">02 / THE COMMUNITY</p>
-          <h2 id="community-title">Find your people.<br><span>Find your next world.</span></h2>
-          <p>Join us on the platforms where Golden Dreams lives. Whether you want to explore our Roblox group or talk with the community, there’s a place for you here.</p>
-        </div>
-
-        <div class="community-links">
-          <a class="community-card roblox-card" href="https://www.roblox.com/communities/747959202" target="_blank" rel="noopener noreferrer" data-reveal>
-            <div class="community-card-top"><span class="platform-kicker">THE OFFICIAL GROUP</span><span class="card-arrow">↗</span></div>
-            <div class="platform-icon roblox-icon" aria-hidden="true"><span></span></div>
-            <div class="community-card-bottom">
-              <div><h3>Roblox</h3><p>Explore the group. Follow the games. Be part of the story.</p></div>
-              <span class="platform-action">VISIT COMMUNITY <b>↗</b></span>
-            </div>
-          </a>
-
-          <a class="community-card discord-card" href="https://discord.gg/ZmtA6eB6h" target="_blank" rel="noopener noreferrer" data-reveal data-reveal-delay="110">
-            <div class="community-card-top"><span class="platform-kicker">THE COMMUNITY HUB</span><span class="card-arrow">↗</span></div>
-            <div class="platform-icon discord-icon" aria-hidden="true"><svg class="discord-mark" viewBox="0 0 24 18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.1 3.1h9.8c2.2 0 3.8 1.6 4.3 4l.7 3.3c.4 2-.9 3.1-2.5 2.2l-2.6-1.7H7.2l-2.6 1.7c-1.6.9-2.9-.2-2.5-2.2L2.8 7c.5-2.3 2.1-3.9 4.3-3.9Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M7.4 7.4h.1M16.5 7.4h.1" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M6.2 3.7 5.3 2.1M17.8 3.7l.9-1.6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></div>
-            <div class="community-card-bottom">
-              <div><h3>Discord</h3><p>Meet the community, follow updates, and join the conversation.</p></div>
-              <span class="platform-action">JOIN THE SERVER <b>↗</b></span>
-            </div>
-          </a>
-        </div>
-
-        <div class="social-coming" data-reveal>
-          <div class="social-heading"><span>MORE PLACES TO CONNECT</span><span>ON THE WAY</span></div>
-          <div class="social-platforms">
-            <div class="social-platform"><span class="social-name">TikTok</span><span class="coming-pill">COMING SOON</span></div>
-            <div class="social-platform"><span class="social-name">Instagram</span><span class="coming-pill">COMING SOON</span></div>
-            <div class="social-platform"><span class="social-name">YouTube</span><span class="coming-pill">COMING SOON</span></div>
-          </div>
-        </div>
+    <section class="play-community section-shell" id="community" aria-labelledby="community-title">
+      <div class="community-party-art" aria-hidden="true"><span class="party-orb orb-pink"></span><span class="party-orb orb-blue"></span><span class="party-orb orb-gold"></span><span class="party-star star-a">✦</span><span class="party-star star-b">✧</span></div>
+      <div class="community-party-copy" data-reveal><div class="play-kicker"><span class="kicker-spark">✦</span> THE MORE, THE MERRIER</div><h2 id="community-title">Come hang out<br>with <span>the crew!</span></h2><p>Join our Roblox group and hop into Discord. Meet other players, share your ideas and be part of the Golden Dreams adventure.</p><div class="play-community-actions"><a class="play-button play-button-gold" href="https://www.roblox.com/communities/747959202" target="_blank" rel="noopener noreferrer"><span class="roblox-diamond" aria-hidden="true"></span> Join Roblox <span class="button-go" aria-hidden="true">➜</span></a><a class="play-button play-button-discord" href="https://discord.gg/ZmtA6eB6h" target="_blank" rel="noopener noreferrer"><span class="play-discord-icon" aria-hidden="true">D</span> Join Discord</a></div></div>
+      <div class="community-join-card" data-reveal data-reveal-delay="120">
+        <div class="join-card-header"><span class="join-card-spark">✦</span><span>YOUR INVITE IS HERE</span></div>
+        <div class="join-platform-row"><span class="join-platform-icon roblox-platform-icon"><span></span></span><div class="join-platform-copy"><b>Roblox Group</b><small>Golden Dreams · #747959202</small></div><a href="https://www.roblox.com/communities/747959202" target="_blank" rel="noopener noreferrer" aria-label="Open Golden Dreams Roblox group">GO <span>↗</span></a></div>
+        <div class="join-platform-row"><span class="join-platform-icon discord-platform-icon"><span>D</span></span><div class="join-platform-copy"><b>Discord Server</b><small>Come say hello!</small></div><a href="https://discord.gg/ZmtA6eB6h" target="_blank" rel="noopener noreferrer" aria-label="Join Golden Dreams Discord server">JOIN <span>↗</span></a></div>
+        <div class="join-card-bottom"><span class="join-online-dot"></span> YOUR NEXT FRIEND COULD BE HERE</div>
       </div>
     </section>
 
-    <section class="closing section-shell" data-reveal>
-      <div class="closing-orbit orbit-a"></div><div class="closing-orbit orbit-b"></div>
-      <p class="section-index">THE NEXT CHAPTER STARTS WITH YOU</p>
-      <h2>Ready to step<br>into <span>Golden Dreams?</span></h2>
-      <div class="closing-actions">
-        <a class="button button-primary" href="https://www.roblox.com/communities/747959202" target="_blank" rel="noopener noreferrer">Join the Roblox group <span class="button-icon" aria-hidden="true">↗</span></a>
-        <a class="button button-quiet" href="https://discord.gg/ZmtA6eB6h" target="_blank" rel="noopener noreferrer"><svg class="discord-mark" viewBox="0 0 24 18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M7.1 3.1h9.8c2.2 0 3.8 1.6 4.3 4l.7 3.3c.4 2-.9 3.1-2.5 2.2l-2.6-1.7H7.2l-2.6 1.7c-1.6.9-2.9-.2-2.5-2.2L2.8 7c.5-2.3 2.1-3.9 4.3-3.9Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M7.4 7.4h.1M16.5 7.4h.1" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M6.2 3.7 5.3 2.1M17.8 3.7l.9-1.6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg> Join Discord</a>
+    <section class="play-social section-shell" aria-labelledby="social-title">
+      <div class="social-title-row" data-reveal><div><div class="play-kicker"><span class="kicker-spark">✦</span> FOLLOW THE FUN</div><h2 id="social-title">More socials, <span>coming soon!</span></h2></div><p>We're getting ready to bring Golden Dreams to more places. Keep an eye out!</p></div>
+      <div class="play-social-grid">
+        <div class="play-social-card social-tiktok" data-reveal><span class="social-symbol">♪</span><b>TikTok</b><span class="social-soon">COMING SOON</span></div>
+        <div class="play-social-card social-instagram" data-reveal data-reveal-delay="80"><span class="social-symbol">◎</span><b>Instagram</b><span class="social-soon">COMING SOON</span></div>
+        <div class="play-social-card social-youtube" data-reveal data-reveal-delay="160"><span class="social-symbol">▶</span><b>YouTube</b><span class="social-soon">COMING SOON</span></div>
       </div>
-      <img class="closing-mark" src="assets/golden-dreams-mark.svg" alt="">
+    </section>
+
+    <section class="play-end">
+      <div class="end-spark end-spark-left">✦</div><div class="end-spark end-spark-right">✧</div>
+      <div class="end-inner section-shell" data-reveal><div class="end-crown">♛</div><p>READY, PLAYER ONE?</p><h2>Let's make some<br><span>golden memories!</span></h2><a class="play-button play-button-gold end-button" href="https://www.roblox.com/communities/747959202" target="_blank" rel="noopener noreferrer"><span class="roblox-diamond" aria-hidden="true"></span> Join the adventure <span class="button-go" aria-hidden="true">➜</span></a></div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-main section-shell">
-      <a class="footer-brand" href="#top" aria-label="Golden Dreams, back to top">
-        <span class="footer-mark-wrap"><img src="assets/golden-dreams-mark.svg" alt=""></span>
-        <span><b>Golden Dreams</b><small>ROBLOX COMMUNITY</small></span>
-      </a>
-      <p class="footer-note">Dream it. Build it.<br>Play it together.</p>
-      <div class="footer-links">
-        <a href="https://www.roblox.com/communities/747959202" target="_blank" rel="noopener noreferrer">Roblox ↗</a>
-        <a href="https://discord.gg/ZmtA6eB6h" target="_blank" rel="noopener noreferrer">Discord ↗</a>
-        <span>TikTok <small>SOON</small></span>
-        <span>Instagram <small>SOON</small></span>
-        <span>YouTube <small>SOON</small></span>
-        <a href="https://github.com/64r3al/Golden-Dreams" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-      </div>
+  <footer class="site-footer play-footer">
+    <div class="footer-main section-shell play-footer-main">
+      <a class="footer-brand play-footer-brand" href="#top" aria-label="Golden Dreams, back to top"><span class="footer-mark-wrap"><img src="assets/golden-dreams-mark.svg" alt=""></span><span><b>Golden Dreams</b><small>PLAY · EXPLORE · DREAM</small></span></a>
+      <p class="footer-note">Made for players.<br>Powered by imagination.</p>
+      <div class="footer-links play-footer-links"><a href="https://www.roblox.com/communities/747959202" target="_blank" rel="noopener noreferrer">Roblox ↗</a><a href="https://discord.gg/ZmtA6eB6h" target="_blank" rel="noopener noreferrer">Discord ↗</a><span>TikTok <small>SOON</small></span><span>Instagram <small>SOON</small></span><span>YouTube <small>SOON</small></span><a href="https://github.com/64r3al/Golden-Dreams" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
     </div>
-    <div class="footer-bottom section-shell">
-      <span>© <span id="current-year">2026</span> GOLDEN DREAMS. ALL RIGHTS RESERVED.</span>
-      <span>AN INDEPENDENT ROBLOX COMMUNITY</span>
-    </div>
+    <div class="footer-bottom section-shell play-footer-bottom"><span>© <span id="current-year">2026</span> GOLDEN DREAMS. ALL RIGHTS RESERVED.</span><span>MADE FOR THE ROBLOX COMMUNITY</span></div>
   </footer>
 </body>
 </html>
