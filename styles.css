@@ -129,8 +129,8 @@ h1 em, h2 em { color: var(--gold); font-weight: 400; }
 .manifesto-section::before { width: 720px; height: 720px; top: -330px; right: -100px; }
 .manifesto-section::after { width: 490px; height: 490px; top: -215px; right: 15px; }
 .manifesto-inner { position: relative; z-index: 1; min-height: 490px; padding-block: 108px 78px; }
-.manifesto-mark { position: absolute; top: 65px; right: 5px; width: 122px; height: 122px; overflow: hidden; opacity: .9; mix-blend-mode: screen; }
-.manifesto-mark img { width: 100%; height: 100%; object-fit: contain; }
+.manifesto-mark { position: absolute; top: 65px; right: 5px; width: 122px; height: 122px; overflow: hidden; border: 1px solid rgba(177,138,80,.34); border-radius: 50%; background: var(--paper); opacity: .96; mix-blend-mode: normal; }
+.manifesto-mark img { width: 100%; height: 100%; object-fit: contain; mix-blend-mode: multiply; }
 .eyebrow-light { color: #c4a675; }
 .manifesto-section h2 { max-width: 800px; font-size: clamp(48px, 6vw, 79px); line-height: 1.1; letter-spacing: -2.8px; }
 .manifesto-section h2 em { color: #d5b582; }
@@ -166,7 +166,7 @@ h1 em, h2 em { color: var(--gold); font-weight: 400; }
 .site-footer { background: #27251f; color: #f2ede4; }
 .footer-main { display: grid; grid-template-columns: 1fr .7fr 1fr; align-items: center; gap: 35px; padding-block: 48px; }
 .footer-brand { gap: 12px; font-family: var(--serif); font-size: 22px; }
-.footer-brand img { width: 55px; height: 55px; opacity: .92; mix-blend-mode: screen; }
+.footer-brand img { width: 55px; height: 55px; padding: 2px; border: 1px solid rgba(177,138,80,.38); border-radius: 50%; background: var(--paper); opacity: .96; mix-blend-mode: normal; }
 .footer-main > p { margin: 0; color: #bcb3a4; font-family: var(--serif); font-size: 14px; font-style: italic; line-height: 1.6; }
 .footer-links { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 13px 24px; }
 .footer-links a { color: #c4bbad; font-size: 9px; transition: color .2s; }
