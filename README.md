@@ -22,6 +22,9 @@ Open http://localhost:8000.
 - `assets/golden-dreams-mark.svg` — original Golden Dreams monogram
 - `assets/dream-world.svg` — original geometric floating world artwork
 - `assets/hero-playworld.svg` — cheerful avatar-filled floating island scene
+- `assets/golden-dreams-hero-desktop.webp` — generated cinematic desktop background
+- `assets/golden-dreams-hero-tablet.webp` — tablet crop of the Golden Dreams world
+- `assets/golden-dreams-hero-phone.webp` — portrait mobile background
 - `assets/world-obby-preview.svg` — obstacle-course concept art
 - `assets/world-pets-preview.svg` — collectible-pets concept art
 - `assets/world-tycoon-preview.svg` — fantasy tycoon concept art
