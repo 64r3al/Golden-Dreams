@@ -15,11 +15,12 @@ Open http://localhost:8000.
 ## Structure
 
 - `index.html` — page structure, SEO metadata, and community destinations
-- `styles.css` — charcoal-and-bronze design system, responsive layout, 3D-inspired visual styling
+- `styles.css` — charcoal-and-bronze design system and 3D-inspired visual styling
+- `responsive.css` — adaptive phone, tablet, laptop, 2K, and 4K layouts with dedicated landscape handling
 - `app.js` — accessible mobile navigation, reveal-on-scroll, and current year
 - `assets/golden-dreams-mark.svg` — original Golden Dreams monogram
 - `assets/dream-world.svg` — custom illustrated 3D-style Roblox-inspired floating world
-- `scripts/check-site.mjs` — dependency-free checks for links, assets, metadata, and accessibility basics
+- `scripts/check-site.mjs` — dependency-free checks for links, assets, metadata, accessibility basics, and required responsive breakpoints
 
 ## Community links
 
