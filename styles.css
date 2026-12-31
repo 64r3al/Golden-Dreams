@@ -48,7 +48,7 @@ img { display: block; max-width: 100%; }
 .nav-discord:hover { background: #2a2d29; border-color: #687b9a; }
 .nav-roblox { border-color: var(--gold); background: var(--gold); color: #171714; font-weight: 700; }
 .nav-roblox:hover { background: var(--gold-light); border-color: var(--gold-light); transform: translateY(-2px); }
-.discord-glyph { width: 18px; height: 14px; display: inline-grid; place-items: center; border: 1.4px solid #a9b6cc; border-radius: 6px 6px 7px 7px; color: #b9c6dc; font-size: 7px; font-weight: 800; line-height: 1; }
+.discord-mark { width: 18px; height: 14px; display: block; flex-shrink: 0; color: #a9b6cc; }
 .external-arrow { color: var(--gold-light); }
 .menu-toggle { display: none; }
 
@@ -165,7 +165,7 @@ img { display: block; max-width: 100%; }
 .platform-icon { position: relative; z-index: 1; width: 54px; height: 54px; display: grid; place-items: center; margin-top: 16px; border: 1px solid var(--line-strong); background: rgba(184,149,98,.07); }
 .roblox-icon span { width: 23px; height: 23px; display: block; border: 3px solid var(--gold-light); transform: rotate(15deg); }
 .discord-icon { border-color: rgba(153,171,201,.25); background: rgba(102,123,153,.1); }
-.discord-icon .discord-glyph { width: 29px; height: 23px; border-width: 2px; border-radius: 9px 9px 10px 10px; font-size: 10px; }
+.discord-icon .discord-mark { width: 29px; height: 23px; }
 .community-card-bottom { position: relative; z-index: 1; display: flex; align-items: end; justify-content: space-between; gap: 18px; margin-top: 24px; }
 .community-card h3 { margin: 0 0 6px; font-family: var(--display); font-size: 27px; font-weight: 700; letter-spacing: -1px; }
 .community-card p { max-width: 290px; margin: 0; color: var(--text-soft); font-size: 9px; line-height: 1.8; }
