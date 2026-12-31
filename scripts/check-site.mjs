@@ -6,6 +6,7 @@ const root = resolve(fileURLToPath(new URL("..", import.meta.url)));
 const html = readFileSync(resolve(root, "index.html"), "utf8");
 const css = readFileSync(resolve(root, "styles.css"), "utf8");
 const responsiveCss = readFileSync(resolve(root, "responsive.css"), "utf8");
+const playfulCss = readFileSync(resolve(root, "playful.css"), "utf8");
 const js = readFileSync(resolve(root, "app.js"), "utf8");
 const errors = [];
 
@@ -44,6 +45,7 @@ if (!/<html\b[^>]*\blang=["']en["']/i.test(html)) errors.push("Document language
 if (!/<h1\b/i.test(html) || (html.match(/<h1\b/gi) ?? []).length !== 1) errors.push("The page must contain exactly one H1.");
 if (!/<meta\s+name=["']description["']\s+content=["'][^"']+["']/i.test(html)) errors.push("Search description metadata is missing.");
 if (!css.includes("@media (prefers-reduced-motion: reduce)")) errors.push("Reduced-motion CSS support is missing.");
+if (!playfulCss.includes(".play-world-card") || !playfulCss.includes(".fun-feature-grid")) errors.push("Playful game hub styling is missing.");
 if (!html.includes('href="responsive.css"')) errors.push("Dedicated responsive stylesheet is not linked.");
 for (const query of ["@media (max-width: 1080px)", "@media (max-width: 820px)", "@media (max-width: 600px)", "@media (max-width: 380px)", "@media (min-width: 1440px)", "@media (min-width: 1920px)", "@media (min-width: 2560px)"]) {
   if (!responsiveCss.includes(query)) errors.push(`Missing responsive breakpoint: ${query}`);
