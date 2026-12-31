@@ -29,4 +29,4 @@ The page links to the official Roblox community (ID: 747959202). Experience card
 
 ## Deploy
 
-The site is static and can be deployed directly to GitHub Pages, Vercel, Netlify, or any static host. No build command or package installation is required.
+The site is static and can be deployed directly to GitHub Pages, Vercel, Netlify, or any static host. No build command or package installation is required. Run `node scripts/check-site.mjs` to verify local assets, in-page links, metadata, and accessibility-oriented implementation checks.
